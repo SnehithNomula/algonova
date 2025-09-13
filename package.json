@@ -1,0 +1,83 @@
+{
+  "name": "algonova",
+  "version": "1.0.0",
+  "description": "Sustainable Algae Farming Platform for India",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process required for static site'",
+    "test": "node -e \"console.log('Running tests...'); require('./js/tests.js')\"",
+    "test:coverage": "echo 'Coverage report would be generated here'",
+    "lighthouse": "lighthouse http://localhost:8000 --output html --output-path ./lighthouse-report.html",
+    "deploy:netlify": "netlify deploy --prod --dir .",
+    "deploy:vercel": "vercel --prod",
+    "deploy:firebase": "firebase deploy",
+    "validate": "html-validate index.html",
+    "minify": "echo 'Minification would be done here'",
+    "optimize": "echo 'Image optimization would be done here'",
+    "audit": "lighthouse http://localhost:8000 --only-categories=performance,accessibility,best-practices,seo",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "algae",
+    "farming",
+    "sustainability",
+    "agriculture",
+    "india",
+    "pwa",
+    "offline-first",
+    "multilingual",
+    "voice-ai"
+  ],
+  "author": "Algonova Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/algonova.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/algonova/issues"
+  },
+  "homepage": "https://algonova.com",
+  "devDependencies": {
+    "lighthouse": "^10.0.0",
+    "html-validate": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "pwa": {
+    "name": "Algonova",
+    "short_name": "Algonova",
+    "description": "Sustainable Algae Farming Platform",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#10b981",
+    "icons": [
+      {
+        "src": "icon-192x192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "icon-512x512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  },
+  "config": {
+    "port": 8000,
+    "host": "localhost"
+  }
+}
+

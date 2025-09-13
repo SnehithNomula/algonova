@@ -1,0 +1,274 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Starter Algonova Kit",
+      "description": "Everything you need to get started with algae farming. Perfect for beginners.",
+      "longDescription": "This comprehensive starter kit includes a micro-photobioreactor, high-yield algae culture, nutrient solution, water testing kit, and detailed instruction manual. Ideal for home use and small-scale farming.",
+      "price": 4500,
+      "originalPrice": 5000,
+      "image": "🌱",
+      "category": "kits",
+      "subcategory": "starter",
+      "farmSize": "small",
+      "badge": "Sale",
+      "rating": 4.8,
+      "reviews": 156,
+      "inStock": true,
+      "features": [
+        "Micro-photobioreactor (5L capacity)",
+        "High-yield algae culture",
+        "Liquid nutrient solution (500ml)",
+        "Water quality test kit",
+        "Detailed instruction manual",
+        "1-year warranty"
+      ],
+      "specifications": {
+        "capacity": "5L",
+        "dimensions": "30x20x15 cm",
+        "weight": "2.5 kg",
+        "power": "12V DC",
+        "warranty": "1 year"
+      },
+      "tags": ["beginner", "home", "small-scale", "complete-kit"]
+    },
+    {
+      "id": 2,
+      "name": "Advanced Algonova Kit",
+      "description": "For medium-scale operations with automated sensors and smart controls.",
+      "longDescription": "The Advanced Kit features automated pH and temperature monitoring, smart controller, larger bioreactor, and advanced filtration system. Perfect for serious hobbyists and small commercial operations.",
+      "price": 12000,
+      "originalPrice": 15000,
+      "image": "🔬",
+      "category": "kits",
+      "subcategory": "advanced",
+      "farmSize": "medium",
+      "badge": "Popular",
+      "rating": 4.9,
+      "reviews": 89,
+      "inStock": true,
+      "features": [
+        "Automated pH monitoring",
+        "Temperature control system",
+        "Smart controller with app",
+        "Larger bioreactor (15L)",
+        "Advanced filtration",
+        "2-year warranty"
+      ],
+      "specifications": {
+        "capacity": "15L",
+        "dimensions": "50x30x25 cm",
+        "weight": "8 kg",
+        "power": "24V DC",
+        "warranty": "2 years"
+      },
+      "tags": ["advanced", "automated", "medium-scale", "smart"]
+    },
+    {
+      "id": 3,
+      "name": "Commercial-Scale System",
+      "description": "Fully automated system for large-scale, high-yield algae farms.",
+      "longDescription": "Our top-tier Commercial System offers complete automation with multiple bioreactors, integrated harvester, AI-driven management dashboard, and climate control. Designed for maximum efficiency and yield.",
+      "price": 50000,
+      "image": "🏭",
+      "category": "systems",
+      "subcategory": "commercial",
+      "farmSize": "large",
+      "rating": 5.0,
+      "reviews": 23,
+      "inStock": true,
+      "features": [
+        "Multiple bioreactors (100L total)",
+        "Automated harvesting system",
+        "AI management dashboard",
+        "Climate control system",
+        "Industrial filtration",
+        "5-year warranty"
+      ],
+      "specifications": {
+        "capacity": "100L",
+        "dimensions": "200x100x80 cm",
+        "weight": "150 kg",
+        "power": "220V AC",
+        "warranty": "5 years"
+      },
+      "tags": ["commercial", "large-scale", "automated", "industrial"]
+    },
+    {
+      "id": 4,
+      "name": "Liquid Algae Nutrients",
+      "description": "Premium nutrient solution that boosts algae growth and biomass production.",
+      "longDescription": "Our specially formulated nutrient blend contains all essential micronutrients for vigorous algae growth. One bottle can last for several harvest cycles and is suitable for all algae species.",
+      "price": 800,
+      "image": "💧",
+      "category": "supplies",
+      "subcategory": "nutrients",
+      "farmSize": "any",
+      "rating": 4.7,
+      "reviews": 234,
+      "inStock": true,
+      "features": [
+        "Essential micronutrients",
+        "Suitable for all algae species",
+        "Long-lasting formula",
+        "Easy to use",
+        "No harmful chemicals",
+        "Made in India"
+      ],
+      "specifications": {
+        "volume": "1L",
+        "shelfLife": "2 years",
+        "pH": "6.5-7.0",
+        "application": "Weekly",
+        "coverage": "50L water"
+      },
+      "tags": ["nutrients", "growth", "essential", "organic"]
+    },
+    {
+      "id": 5,
+      "name": "Water Quality Test Kit",
+      "description": "Comprehensive testing kit to ensure optimal conditions for your algae.",
+      "longDescription": "This easy-to-use test kit provides accurate readings for pH, salinity, dissolved oxygen, and nutrient levels. Essential for maintaining perfect growing conditions and troubleshooting problems.",
+      "price": 1500,
+      "originalPrice": 1800,
+      "image": "🧪",
+      "category": "supplies",
+      "subcategory": "testing",
+      "farmSize": "any",
+      "badge": "Sale",
+      "rating": 4.6,
+      "reviews": 178,
+      "inStock": true,
+      "features": [
+        "pH testing strips",
+        "Salinity meter",
+        "Dissolved oxygen test",
+        "Nutrient level indicators",
+        "Color-coded results",
+        "Instruction manual"
+      ],
+      "specifications": {
+        "tests": "100+",
+        "accuracy": "±0.1 pH",
+        "range": "pH 4-10",
+        "shelfLife": "1 year",
+        "madeIn": "India"
+      },
+      "tags": ["testing", "quality", "monitoring", "essential"]
+    },
+    {
+      "id": 6,
+      "name": "Automated Harvester",
+      "description": "Efficiently collect your algae with minimal effort using this automated system.",
+      "longDescription": "The Automated Harvester separates algae biomass from water using gentle filtration, reducing manual labor and improving yield efficiency. Perfect for medium to large-scale operations.",
+      "price": 25000,
+      "image": "⚙️",
+      "category": "equipment",
+      "subcategory": "harvesting",
+      "farmSize": "medium",
+      "rating": 4.8,
+      "reviews": 67,
+      "inStock": true,
+      "features": [
+        "Gentle filtration system",
+        "Adjustable mesh sizes",
+        "Automatic water recycling",
+        "Easy cleaning",
+        "Stainless steel construction",
+        "3-year warranty"
+      ],
+      "specifications": {
+        "capacity": "50L/hour",
+        "dimensions": "80x40x30 cm",
+        "weight": "25 kg",
+        "power": "110V AC",
+        "warranty": "3 years"
+      },
+      "tags": ["harvesting", "automated", "efficiency", "equipment"]
+    },
+    {
+      "id": 7,
+      "name": "LED Grow Lights",
+      "description": "Energy-efficient LED lights optimized for algae photosynthesis.",
+      "longDescription": "These specialized LED grow lights provide the perfect spectrum for algae growth, with adjustable intensity and timer functions. Energy-efficient and long-lasting.",
+      "price": 3500,
+      "image": "💡",
+      "category": "equipment",
+      "subcategory": "lighting",
+      "farmSize": "small",
+      "rating": 4.5,
+      "reviews": 145,
+      "inStock": true,
+      "features": [
+        "Full spectrum LED",
+        "Adjustable intensity",
+        "Timer function",
+        "Energy efficient",
+        "Waterproof design",
+        "2-year warranty"
+      ],
+      "specifications": {
+        "power": "50W",
+        "spectrum": "400-700nm",
+        "coverage": "2x2 feet",
+        "lifespan": "50,000 hours",
+        "warranty": "2 years"
+      },
+      "tags": ["lighting", "led", "energy-efficient", "growth"]
+    },
+    {
+      "id": 8,
+      "name": "Storage Containers Set",
+      "description": "Food-grade containers for storing harvested algae safely.",
+      "longDescription": "Set of 5 food-grade plastic containers with airtight lids, perfect for storing fresh or dried algae. BPA-free and dishwasher safe.",
+      "price": 1200,
+      "image": "📦",
+      "category": "supplies",
+      "subcategory": "storage",
+      "farmSize": "any",
+      "rating": 4.4,
+      "reviews": 98,
+      "inStock": true,
+      "features": [
+        "Food-grade plastic",
+        "Airtight lids",
+        "BPA-free",
+        "Dishwasher safe",
+        "Stackable design",
+        "Various sizes"
+      ],
+      "specifications": {
+        "capacity": "1L, 2L, 5L",
+        "material": "Food-grade plastic",
+        "lids": "Airtight",
+        "dishwasher": "Safe",
+        "bpa": "Free"
+      },
+      "tags": ["storage", "containers", "food-grade", "preservation"]
+    }
+  ],
+  "categories": {
+    "kits": {
+      "name": "Starter Kits",
+      "description": "Complete packages for getting started with algae farming",
+      "icon": "fas fa-box"
+    },
+    "supplies": {
+      "name": "Supplies",
+      "description": "Essential supplies and consumables for algae farming",
+      "icon": "fas fa-tools"
+    },
+    "equipment": {
+      "name": "Equipment",
+      "description": "Professional equipment for advanced algae farming",
+      "icon": "fas fa-cogs"
+    },
+    "systems": {
+      "name": "Systems",
+      "description": "Complete automated systems for commercial operations",
+      "icon": "fas fa-industry"
+    }
+  }
+}
+
+

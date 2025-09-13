@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algonova - Sustainable Algae Farming Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#10b981">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Algonova">
+    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiMxMGI5ODEiLz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyek0xMiAxOGMtMy4zMSAwLTYtMi42OS02LTZzMi42OS02IDYtNiA2IDIuNjkgNiA2LTIuNjkgNi02IDZ6Ii8+CjxwYXRoIGQ9Ik0xMiA4Yy0yLjIxIDAtNCAxLjc5LTQgNHMxLjc5IDQgNCA0IDQtMS43OSA0LTQtMS43OS00LTQtNHoiLz4KPC9zdmc+Cjwvc3ZnPgo=">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="algae-animation">
+                <div class="algae-cell"></div>
+                <div class="algae-cell"></div>
+                <div class="algae-cell"></div>
+            </div>
+            <h2 class="loading-title">Algonova</h2>
+            <p class="loading-subtitle">Growing the Future Green</p>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Main App Container -->
+    <div id="app" class="app-container" style="display: none;">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-seedling"></i>
+                    <span>Algonova</span>
+                </div>
+                <div class="header-actions">
+                    <button id="language-btn" class="btn-icon" title="Change Language">
+                        <i class="fas fa-globe"></i>
+                    </button>
+                    <button id="settings-btn" class="btn-icon" title="Settings">
+                        <i class="fas fa-cog"></i>
+                    </button>
+                    <button id="flamingo-btn" class="btn-flamingo" title="Talk to Flamingo">
+                        <i class="fas fa-robot"></i>
+                    </button>
+                    <button id="auth-btn" class="btn-auth" style="display: none;">
+                        <i class="fas fa-user"></i>
+                        <span data-translate="sign_in">Sign In</span>
+                    </button>
+                    <button id="logout-btn" class="btn-logout" style="display: none;">
+                        <i class="fas fa-sign-out-alt"></i>
+                        <span data-translate="logout">Logout</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Page (Before Sign-in) -->
+            <section id="home-page" class="page active">
+                <div class="home-hero">
+                    <div class="home-hero-content">
+                        <h1 class="home-title">
+                            <span class="title-main">Algonova</span>
+                            <span class="title-sub" data-translate="home_subtitle">Sustainable Algae Farming Platform</span>
+                        </h1>
+                        <p class="home-description" data-translate="home_description">
+                            Join the green revolution! Algonova empowers farmers, collectors, NGOs, scientists, and citizens to build a sustainable algae farming ecosystem across India.
+                        </p>
+                        <div class="home-stats">
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="1000">0</div>
+                                <div class="stat-label" data-translate="farmers_joined">Farmers Joined</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="5000">0</div>
+                                <div class="stat-label" data-translate="kg_harvested">Kg Harvested</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="10000">0</div>
+                                <div class="stat-label" data-translate="co2_captured">Kg CO₂ Captured</div>
+                            </div>
+                        </div>
+                        <button id="get-started-btn" class="btn-primary btn-large">
+                            <span data-translate="get_started">Get Started</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="home-features">
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <h3 data-translate="feature_farming">Smart Farming</h3>
+                            <p data-translate="feature_farming_desc">AI-powered tools and guidance for optimal algae cultivation</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3 data-translate="feature_community">Community</h3>
+                            <p data-translate="feature_community_desc">Connect with farmers, buyers, and experts in the ecosystem</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3 data-translate="feature_sustainability">Sustainability</h3>
+                            <p data-translate="feature_sustainability_desc">Track your environmental impact and CO₂ reduction</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 data-translate="feature_analytics">Analytics</h3>
+                            <p data-translate="feature_analytics_desc">Real-time insights and performance tracking</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="home-roles">
+                    <h2 data-translate="who_can_join">Who Can Join?</h2>
+                    <div class="roles-preview">
+                        <div class="role-preview-card">
+                            <i class="fas fa-seedling"></i>
+                            <h4 data-translate="farmer">Farmer</h4>
+                            <p data-translate="farmer_preview">Grow algae and earn sustainable income</p>
+                        </div>
+                        <div class="role-preview-card">
+                            <i class="fas fa-shopping-cart"></i>
+                            <h4 data-translate="buyer">Buyer</h4>
+                            <p data-translate="buyer_preview">Source quality algae products directly</p>
+                        </div>
+                        <div class="role-preview-card">
+                            <i class="fas fa-hands-helping"></i>
+                            <h4 data-translate="ngo_worker">NGO Worker</h4>
+                            <p data-translate="ngo_worker_preview">Spread awareness and education</p>
+                        </div>
+                        <div class="role-preview-card">
+                            <i class="fas fa-microscope"></i>
+                            <h4 data-translate="scientist">Scientist</h4>
+                            <p data-translate="scientist_preview">Research and data collection</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Language Selection Modal -->
+            <div id="language-modal" class="modal active">
+                <div class="modal-content language-modal-content">
+                    <div class="language-selection">
+                        <h3 data-translate="choose_language">Choose Your Language</h3>
+                        <div class="language-grid">
+                            <button class="language-btn active" data-lang="en">
+                                <span class="language-letter">E</span>
+                                <span>English</span>
+                            </button>
+                            <button class="language-btn" data-lang="hi">
+                                <span class="language-letter">ह</span>
+                                <span>हिंदी</span>
+                            </button>
+                            <button class="language-btn" data-lang="te">
+                                <span class="language-letter">త</span>
+                                <span>తెలుగు</span>
+                            </button>
+                            <button class="language-btn" data-lang="ta">
+                                <span class="language-letter">த</span>
+                                <span>தமிழ்</span>
+                            </button>
+                            <button class="language-btn" data-lang="bn">
+                                <span class="language-letter">ব</span>
+                                <span>বাংলা</span>
+                            </button>
+                            <button class="language-btn" data-lang="mr">
+                                <span class="language-letter">म</span>
+                                <span>मराठी</span>
+                            </button>
+                            <button class="language-btn" data-lang="ur">
+                                <span class="language-letter">ا</span>
+                                <span>اردو</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Role Selection Modal -->
+            <div id="role-modal" class="modal">
+                <div class="modal-content role-modal-content">
+                    <div class="role-selection">
+                        <div class="role-header">
+                            <h2 class="role-title" data-translate="role_selection_title">What's Your Role?</h2>
+                            <p class="role-subtitle" data-translate="role_selection_description">
+                                Select the role that best describes you to personalize your Algonova experience.
+                            </p>
+                        </div>
+                        
+                        <div class="role-grid">
+                            <button class="role-card" data-role="farmer">
+                                <div class="role-card-bg"></div>
+                                <div class="role-icon">
+                                    <i class="fas fa-seedling"></i>
+                                </div>
+                                <div class="role-content">
+                                    <h4 data-translate="farmer">Farmer</h4>
+                                    <p data-translate="farmer_desc">Grow algae and sell directly to buyers</p>
+                                </div>
+                                <div class="role-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </button>
+                            
+                            <button class="role-card" data-role="buyer">
+                                <div class="role-card-bg"></div>
+                                <div class="role-icon">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </div>
+                                <div class="role-content">
+                                    <h4 data-translate="buyer">Buyer</h4>
+                                    <p data-translate="buyer_desc">Purchase algae products directly from farmers</p>
+                                </div>
+                                <div class="role-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </button>
+                            
+                            <button class="role-card" data-role="ngo">
+                                <div class="role-card-bg"></div>
+                                <div class="role-icon">
+                                    <i class="fas fa-hands-helping"></i>
+                                </div>
+                                <div class="role-content">
+                                    <h4 data-translate="ngo_worker">NGO Worker</h4>
+                                    <p data-translate="ngo_worker_desc">Spread awareness and education</p>
+                                </div>
+                                <div class="role-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </button>
+                            
+                            <button class="role-card" data-role="scientist">
+                                <div class="role-card-bg"></div>
+                                <div class="role-icon">
+                                    <i class="fas fa-microscope"></i>
+                                </div>
+                                <div class="role-content">
+                                    <h4 data-translate="scientist">Scientist</h4>
+                                    <p data-translate="scientist_desc">Research and data collection</p>
+                                </div>
+                                <div class="role-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </button>
+                            
+                            <button class="role-card" data-role="citizen">
+                                <div class="role-card-bg"></div>
+                                <div class="role-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="role-content">
+                                    <h4 data-translate="citizen">Citizen</h4>
+                                    <p data-translate="citizen_desc">Learn and contribute</p>
+                                </div>
+                                <div class="role-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </button>
+                        </div>
+                        
+                        <div class="role-actions">
+                            <button id="continue-btn" class="btn-primary btn-large" disabled>
+                                <span data-translate="continue">Continue</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sign In/Sign Up Page -->
+            <section id="auth-page" class="page">
+                <div class="auth-hero">
+                    <div class="auth-hero-content">
+                        <h1 class="auth-hero-title">
+                            <span class="title-main">Algonova</span>
+                            <span class="title-sub" data-translate="auth_title">Join the Green Revolution</span>
+                        </h1>
+                        <p class="auth-hero-description" data-translate="auth_description">
+                            Create your account or sign in to start your sustainable algae farming journey.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Auth Forms -->
+                <div class="auth-container">
+                    <div class="auth-tabs">
+                        <button class="auth-tab active" data-tab="signin">
+                            <span data-translate="sign_in">Sign In</span>
+                        </button>
+                        <button class="auth-tab" data-tab="signup">
+                            <span data-translate="sign_up">Sign Up</span>
+                        </button>
+                    </div>
+
+                    <!-- Sign In Form -->
+                    <div class="auth-form active" id="signin-form">
+                        <form class="form">
+                            <div class="form-group">
+                                <label for="signin-email" data-translate="email">Email</label>
+                                <input type="email" id="signin-email" class="form-input" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signin-password" data-translate="password">Password</label>
+                                <input type="password" id="signin-password" class="form-input" placeholder="Enter your password" required>
+                            </div>
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="remember-me">
+                                    <span class="checkmark"></span>
+                                    <span data-translate="remember_me">Remember me</span>
+                                </label>
+                                <a href="#" class="forgot-password" data-translate="forgot_password">Forgot Password?</a>
+                            </div>
+                            <button type="submit" class="btn-primary btn-full">
+                                <span data-translate="sign_in">Sign In</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Sign Up Form -->
+                    <div class="auth-form" id="signup-form">
+                        <form class="form">
+                            <div class="form-group">
+                                <label for="signup-name" data-translate="full_name">Full Name</label>
+                                <input type="text" id="signup-name" class="form-input" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signup-email" data-translate="email">Email</label>
+                                <input type="email" id="signup-email" class="form-input" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signup-phone" data-translate="phone">Phone Number</label>
+                                <input type="tel" id="signup-phone" class="form-input" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signup-password" data-translate="password">Password</label>
+                                <input type="password" id="signup-password" class="form-input" placeholder="Create a password" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="signup-confirm-password" data-translate="confirm_password">Confirm Password</label>
+                                <input type="password" id="signup-confirm-password" class="form-input" placeholder="Confirm your password" required>
+                            </div>
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="agree-terms" required>
+                                    <span class="checkmark"></span>
+                                    <span data-translate="agree_terms">I agree to the Terms and Conditions</span>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn-primary btn-full">
+                                <span data-translate="create_account">Create Account</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Social Login -->
+                    <div class="social-login">
+                        <div class="divider">
+                            <span data-translate="or_continue_with">Or continue with</span>
+                        </div>
+                        <div class="social-buttons">
+                            <button class="social-btn google-btn">
+                                <i class="fab fa-google"></i>
+                                <span>Google</span>
+                            </button>
+                            <button class="social-btn facebook-btn">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Page -->
+            <section id="dashboard-page" class="page">
+                <div class="dashboard-header">
+                    <h1 data-translate="dashboard">Dashboard</h1>
+                    <div class="user-info">
+                        <span id="user-role"></span>
+                        <span id="user-name"></span>
+                    </div>
+                </div>
+
+                <!-- Progress Trackers -->
+                <div class="progress-section">
+                    <div class="progress-card">
+                        <div class="progress-header">
+                            <h3 data-translate="algae_growth_progress">Algae Growth Progress</h3>
+                            <span class="progress-percentage">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-target="75"></div>
+                        </div>
+                        <div class="progress-stats">
+                            <span class="current-value">0 kg</span>
+                            <span class="target-value" data-translate="target">Target: 100 kg</span>
+                        </div>
+                    </div>
+
+                    <div class="progress-card">
+                        <div class="progress-header">
+                            <h3 data-translate="revenue_tracker">Revenue Tracker</h3>
+                            <span class="progress-percentage">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-target="60"></div>
+                        </div>
+                        <div class="progress-stats">
+                            <span class="current-value">₹0</span>
+                            <span class="target-value" data-translate="target">Target: ₹50,000</span>
+                        </div>
+                    </div>
+
+                    <div class="progress-card">
+                        <div class="progress-header">
+                            <h3 data-translate="co2_absorption">CO₂ Absorption</h3>
+                            <span class="progress-percentage">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-target="80"></div>
+                        </div>
+                        <div class="progress-stats">
+                            <span class="current-value">0 kg</span>
+                            <span class="target-value" data-translate="target">Target: 500 kg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <h3 data-translate="quick_actions">Quick Actions</h3>
+                    <div class="action-grid">
+                        <button class="action-btn" data-action="log-harvest">
+                            <i class="fas fa-seedling"></i>
+                            <span data-translate="log_harvest">Log Harvest</span>
+                        </button>
+                        <button class="action-btn" data-action="check-weather">
+                            <i class="fas fa-cloud-sun"></i>
+                            <span data-translate="check_weather">Weather</span>
+                        </button>
+                        <button class="action-btn" data-action="schedule-pickup">
+                            <i class="fas fa-truck"></i>
+                            <span data-translate="schedule_pickup">Schedule Pickup</span>
+                        </button>
+                        <button class="action-btn" data-action="view-guides">
+                            <i class="fas fa-book"></i>
+                            <span data-translate="view_guides">Farming Guides</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Activity Timeline -->
+                <div class="activity-timeline">
+                    <h3 data-translate="activity_timeline">Recent Activity</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4 data-translate="harvested_kg">Harvested 5 kg algae</h4>
+                                <p data-translate="hours_ago">2 hours ago</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4 data-translate="watered_tanks">Watered algae tanks</h4>
+                                <p data-translate="hours_ago_6">6 hours ago</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4 data-translate="first_harvest">First harvest completed!</h4>
+                                <p data-translate="days_ago">2 days ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Shop Page -->
+            <section id="shop-page" class="page">
+                <div class="shop-header">
+                    <h1 data-translate="marketplace">Algonova Marketplace</h1>
+                    <div class="shop-filters">
+                        <button class="filter-btn active" data-filter="all" data-translate="all">All</button>
+                        <button class="filter-btn" data-filter="kits" data-translate="starter_kits">Starter Kits</button>
+                        <button class="filter-btn" data-filter="supplies" data-translate="supplies">Supplies</button>
+                        <button class="filter-btn" data-filter="equipment" data-translate="equipment">Equipment</button>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be loaded dynamically -->
+                </div>
+            </section>
+
+            <!-- Collection Hubs Page -->
+            <section id="hubs-page" class="page">
+                <div class="hubs-header">
+                    <h1 data-translate="nearby_collection_hubs">Nearby Collection Hubs</h1>
+                    <button id="refresh-location" class="btn-secondary">
+                        <i class="fas fa-location-arrow"></i>
+                        <span data-translate="refresh_location">Refresh Location</span>
+                    </button>
+                </div>
+
+                <div class="map-container">
+                    <div id="map" class="map-placeholder">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p data-translate="interactive_map">Interactive map will load here</p>
+                    </div>
+                </div>
+
+                <div class="hubs-list" id="hubs-list">
+                    <!-- Hubs will be loaded dynamically -->
+                </div>
+            </section>
+
+            <!-- Settings Page -->
+            <section id="settings-page" class="page">
+                <div class="settings-header">
+                    <h1 data-translate="settings">Settings</h1>
+                </div>
+
+                <div class="settings-content">
+                    <div class="settings-section">
+                        <h3 data-translate="language_region">Language & Region</h3>
+                        <div class="setting-item">
+                            <label data-translate="language">Language</label>
+                            <select id="language-select">
+                                <option value="en">English</option>
+                                <option value="hi">हिंदी</option>
+                                <option value="te">తెలుగు</option>
+                                <option value="ta">தமிழ்</option>
+                                <option value="bn">বাংলা</option>
+                                <option value="mr">मराठी</option>
+                                <option value="ur">اردو</option>
+                                <option value="es">Español</option>
+                                <option value="de">Deutsch</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3 data-translate="notifications">Notifications</h3>
+                        <div class="setting-item">
+                            <label>
+                                <input type="checkbox" checked>
+                                <span data-translate="harvest_reminders">Harvest reminders</span>
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <label>
+                                <input type="checkbox" checked>
+                                <span data-translate="weather_alerts">Weather alerts</span>
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <label>
+                                <input type="checkbox" checked>
+                                <span data-translate="market_updates">Market updates</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3 data-translate="account">Account</h3>
+                        <div class="setting-item">
+                            <label data-translate="name">Name</label>
+                            <input type="text" placeholder="Enter your name" data-translate-placeholder="enter_name">
+                        </div>
+                        <div class="setting-item">
+                            <label data-translate="phone">Phone</label>
+                            <input type="tel" placeholder="Enter your phone number" data-translate-placeholder="enter_phone">
+                        </div>
+                        <div class="setting-item">
+                            <label data-translate="location">Location</label>
+                            <input type="text" placeholder="Enter your location" data-translate-placeholder="enter_location">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Navigation -->
+        <nav class="bottom-nav" id="bottom-nav" style="display: none;">
+            <button class="nav-item active" data-page="dashboard">
+                <i class="fas fa-home"></i>
+                <span data-translate="dashboard">Dashboard</span>
+            </button>
+            <button class="nav-item" data-page="shop">
+                <i class="fas fa-store"></i>
+                <span data-translate="shop">Shop</span>
+            </button>
+            <button class="nav-item" data-page="hubs">
+                <i class="fas fa-map-marker-alt"></i>
+                <span data-translate="hubs">Hubs</span>
+            </button>
+            <button class="nav-item" data-page="settings">
+                <i class="fas fa-cog"></i>
+                <span data-translate="settings">Settings</span>
+            </button>
+        </nav>
+
+        <!-- Flamingo AI Assistant -->
+        <div id="flamingo-assistant" class="flamingo-assistant">
+            <div class="flamingo-header">
+                <h3>Flamingo AI Assistant</h3>
+                <button id="close-flamingo" class="btn-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="flamingo-content">
+                <div class="flamingo-messages" id="flamingo-messages">
+                    <div class="message flamingo-message">
+                        <div class="message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <p>Hello! I'm Flamingo, your AI assistant. How can I help you with your algae farming today?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flamingo-input">
+                    <input type="text" id="flamingo-input" placeholder="Ask me anything about algae farming...">
+                    <button id="send-message" class="btn-send">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Scripts -->
+        <script src="js/translations.js"></script>
+        <script src="js/main.js"></script>
+        <script src="js/dashboard.js"></script>
+        <script src="js/flamingo.js"></script>
+        <script src="js/shop.js"></script>
+        <script src="js/hubs.js"></script>
+        <script src="js/offline.js"></script>
+        <script src="js/analytics.js"></script>
+        <script src="js/tests.js"></script>
+</body>
+</html>
+

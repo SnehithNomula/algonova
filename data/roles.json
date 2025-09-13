@@ -1,0 +1,124 @@
+{
+  "farmer": {
+    "name": "Farmer",
+    "description": "Grow algae and earn income",
+    "icon": "fas fa-seedling",
+    "color": "green",
+    "features": [
+      "Algae growth tracking",
+      "Harvest logging",
+      "Revenue monitoring",
+      "Market prices",
+      "Farming guides",
+      "Equipment recommendations"
+    ],
+    "dashboard_sections": [
+      "progress_trackers",
+      "quick_actions",
+      "activity_timeline",
+      "recommendations"
+    ]
+  },
+  "collector": {
+    "name": "Collector",
+    "description": "Manage pickup and logistics",
+    "icon": "fas fa-truck",
+    "color": "blue",
+    "features": [
+      "Pickup scheduling",
+      "Route optimization",
+      "Inventory management",
+      "Farmer network",
+      "Payment processing",
+      "Performance analytics"
+    ],
+    "dashboard_sections": [
+      "pickup_schedule",
+      "inventory_tracker",
+      "farmer_map",
+      "demand_forecasting"
+    ]
+  },
+  "ngo": {
+    "name": "NGO Worker",
+    "description": "Spread awareness and education",
+    "icon": "fas fa-hands-helping",
+    "color": "purple",
+    "features": [
+      "Campaign management",
+      "Educational content",
+      "Farmer outreach",
+      "Impact tracking",
+      "Community building",
+      "Resource distribution"
+    ],
+    "dashboard_sections": [
+      "campaign_toolkit",
+      "performance_reports",
+      "content_management",
+      "community_engagement"
+    ]
+  },
+  "scientist": {
+    "name": "Scientist",
+    "description": "Research and data collection",
+    "icon": "fas fa-microscope",
+    "color": "orange",
+    "features": [
+      "Data collection",
+      "Sample analysis",
+      "Research logs",
+      "Collaboration tools",
+      "Publication support",
+      "Field studies"
+    ],
+    "dashboard_sections": [
+      "research_data",
+      "sample_upload",
+      "collaboration_tools",
+      "publication_tracker"
+    ]
+  },
+  "buyer": {
+    "name": "Buyer",
+    "description": "Purchase algae products",
+    "icon": "fas fa-shopping-cart",
+    "color": "teal",
+    "features": [
+      "Product catalog",
+      "Quality standards",
+      "Bulk ordering",
+      "Supplier network",
+      "Quality assurance",
+      "Supply chain tracking"
+    ],
+    "dashboard_sections": [
+      "product_catalog",
+      "order_management",
+      "supplier_network",
+      "quality_reports"
+    ]
+  },
+  "citizen": {
+    "name": "Citizen",
+    "description": "Learn and contribute",
+    "icon": "fas fa-user",
+    "color": "gray",
+    "features": [
+      "Educational content",
+      "Environmental impact",
+      "Community participation",
+      "Sample submission",
+      "Awareness campaigns",
+      "Volunteer opportunities"
+    ],
+    "dashboard_sections": [
+      "learning_center",
+      "environmental_impact",
+      "community_news",
+      "volunteer_opportunities"
+    ]
+  }
+}
+
+

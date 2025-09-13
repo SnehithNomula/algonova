@@ -1,0 +1,49 @@
+{
+  "en": {
+    "name": "English",
+    "flag": "🇺🇸",
+    "rtl": false
+  },
+  "hi": {
+    "name": "हिंदी",
+    "flag": "🇮🇳",
+    "rtl": false
+  },
+  "te": {
+    "name": "తెలుగు",
+    "flag": "🇮🇳",
+    "rtl": false
+  },
+  "ta": {
+    "name": "தமிழ்",
+    "flag": "🇮🇳",
+    "rtl": false
+  },
+  "bn": {
+    "name": "বাংলা",
+    "flag": "🇮🇳",
+    "rtl": false
+  },
+  "mr": {
+    "name": "मराठी",
+    "flag": "🇮🇳",
+    "rtl": false
+  },
+  "ur": {
+    "name": "اردو",
+    "flag": "🇵🇰",
+    "rtl": true
+  },
+  "es": {
+    "name": "Español",
+    "flag": "🇪🇸",
+    "rtl": false
+  },
+  "de": {
+    "name": "Deutsch",
+    "flag": "🇩🇪",
+    "rtl": false
+  }
+}
+
+

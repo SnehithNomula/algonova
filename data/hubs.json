@@ -1,0 +1,236 @@
+{
+  "hubs": [
+    {
+      "id": 1,
+      "name": "Central Algae Hub",
+      "address": "123 Green Street, Bandra West, Mumbai 400050",
+      "phone": "+91 98765 43210",
+      "email": "central@algonova.com",
+      "status": "open",
+      "operatingHours": {
+        "monday": "9:00 AM - 5:00 PM",
+        "tuesday": "9:00 AM - 5:00 PM",
+        "wednesday": "9:00 AM - 5:00 PM",
+        "thursday": "9:00 AM - 5:00 PM",
+        "friday": "9:00 AM - 5:00 PM",
+        "saturday": "10:00 AM - 4:00 PM",
+        "sunday": "Closed"
+      },
+      "coordinates": {
+        "lat": 19.0544,
+        "lng": 72.8406
+      },
+      "services": ["Collection", "Testing", "Payment", "Storage"],
+      "capacity": "500 kg/day",
+      "currentLoad": "75%",
+      "rating": 4.8,
+      "reviews": 156,
+      "features": [
+        "24/7 collection point",
+        "Quality testing facility",
+        "Instant payment",
+        "Cold storage",
+        "Pickup scheduling"
+      ],
+      "rates": {
+        "Basic Quality": "₹60/kg",
+        "Premium Quality": "₹90/kg",
+        "Organic Certified": "₹120/kg"
+      },
+      "description": "Our flagship collection center with state-of-the-art facilities and 24/7 operations.",
+      "amenities": ["Parking", "Restroom", "Waiting Area", "WiFi", "Refreshments"]
+    },
+    {
+      "id": 2,
+      "name": "North Village Depot",
+      "address": "456 Eco Road, Andheri East, Mumbai 400069",
+      "phone": "+91 98765 43211",
+      "email": "north@algonova.com",
+      "status": "open",
+      "operatingHours": {
+        "monday": "10:00 AM - 4:00 PM",
+        "tuesday": "10:00 AM - 4:00 PM",
+        "wednesday": "10:00 AM - 4:00 PM",
+        "thursday": "10:00 AM - 4:00 PM",
+        "friday": "10:00 AM - 4:00 PM",
+        "saturday": "11:00 AM - 3:00 PM",
+        "sunday": "Closed"
+      },
+      "coordinates": {
+        "lat": 19.1136,
+        "lng": 72.8697
+      },
+      "services": ["Collection", "Payment"],
+      "capacity": "300 kg/day",
+      "currentLoad": "45%",
+      "rating": 4.6,
+      "reviews": 89,
+      "features": [
+        "Rural collection point",
+        "Fair pricing",
+        "Community support",
+        "Educational programs"
+      ],
+      "rates": {
+        "Basic Quality": "₹55/kg",
+        "Premium Quality": "₹85/kg",
+        "Organic Certified": "₹115/kg"
+      },
+      "description": "Community-focused collection point serving rural and suburban areas.",
+      "amenities": ["Parking", "Restroom", "Community Center"]
+    },
+    {
+      "id": 3,
+      "name": "East Side Collection Point",
+      "address": "789 Sustainable Lane, Powai, Mumbai 400076",
+      "phone": "+91 98765 43212",
+      "email": "east@algonova.com",
+      "status": "closed",
+      "operatingHours": {
+        "monday": "11:00 AM - 3:00 PM",
+        "tuesday": "11:00 AM - 3:00 PM",
+        "wednesday": "11:00 AM - 3:00 PM",
+        "thursday": "11:00 AM - 3:00 PM",
+        "friday": "11:00 AM - 3:00 PM",
+        "saturday": "12:00 PM - 2:00 PM",
+        "sunday": "Closed"
+      },
+      "coordinates": {
+        "lat": 19.1197,
+        "lng": 72.9064
+      },
+      "services": ["Collection", "Testing", "Payment"],
+      "capacity": "200 kg/day",
+      "currentLoad": "0%",
+      "rating": 4.4,
+      "reviews": 67,
+      "features": [
+        "Research facility",
+        "Quality analysis",
+        "Data collection",
+        "Innovation center"
+      ],
+      "rates": {
+        "Basic Quality": "₹65/kg",
+        "Premium Quality": "₹95/kg",
+        "Organic Certified": "₹125/kg"
+      },
+      "description": "Research and innovation center with advanced testing facilities.",
+      "amenities": ["Research Lab", "Conference Room", "Parking"]
+    },
+    {
+      "id": 4,
+      "name": "South Bay Collection Center",
+      "address": "321 Marine Drive, Colaba, Mumbai 400001",
+      "phone": "+91 98765 43213",
+      "email": "south@algonova.com",
+      "status": "open",
+      "operatingHours": {
+        "monday": "8:00 AM - 6:00 PM",
+        "tuesday": "8:00 AM - 6:00 PM",
+        "wednesday": "8:00 AM - 6:00 PM",
+        "thursday": "8:00 AM - 6:00 PM",
+        "friday": "8:00 AM - 6:00 PM",
+        "saturday": "9:00 AM - 5:00 PM",
+        "sunday": "10:00 AM - 4:00 PM"
+      },
+      "coordinates": {
+        "lat": 18.9220,
+        "lng": 72.8347
+      },
+      "services": ["Collection", "Testing", "Payment", "Storage", "Export"],
+      "capacity": "1000 kg/day",
+      "currentLoad": "90%",
+      "rating": 4.9,
+      "reviews": 234,
+      "features": [
+        "Premium collection center",
+        "Export facility",
+        "Advanced testing",
+        "Cold chain storage",
+        "International standards"
+      ],
+      "rates": {
+        "Basic Quality": "₹70/kg",
+        "Premium Quality": "₹100/kg",
+        "Organic Certified": "₹130/kg"
+      },
+      "description": "Premium collection center with export facilities and international quality standards.",
+      "amenities": ["Premium Lounge", "Export Office", "Cold Storage", "Quality Lab", "Parking", "WiFi"]
+    },
+    {
+      "id": 5,
+      "name": "West Coast Processing Hub",
+      "address": "654 Ocean View, Juhu, Mumbai 400049",
+      "phone": "+91 98765 43214",
+      "email": "west@algonova.com",
+      "status": "open",
+      "operatingHours": {
+        "monday": "7:00 AM - 7:00 PM",
+        "tuesday": "7:00 AM - 7:00 PM",
+        "wednesday": "7:00 AM - 7:00 PM",
+        "thursday": "7:00 AM - 7:00 PM",
+        "friday": "7:00 AM - 7:00 PM",
+        "saturday": "8:00 AM - 6:00 PM",
+        "sunday": "9:00 AM - 5:00 PM"
+      },
+      "coordinates": {
+        "lat": 19.1074,
+        "lng": 72.8263
+      },
+      "services": ["Collection", "Processing", "Testing", "Payment", "Storage"],
+      "capacity": "800 kg/day",
+      "currentLoad": "60%",
+      "rating": 4.7,
+      "reviews": 178,
+      "features": [
+        "Processing facility",
+        "Value-added products",
+        "Bulk storage",
+        "Quality control",
+        "Distribution center"
+      ],
+      "rates": {
+        "Basic Quality": "₹58/kg",
+        "Premium Quality": "₹88/kg",
+        "Organic Certified": "₹118/kg"
+      },
+      "description": "Integrated processing and collection hub with value-added product capabilities.",
+      "amenities": ["Processing Plant", "Bulk Storage", "Quality Control", "Distribution", "Parking", "Cafeteria"]
+    }
+  ],
+  "services": {
+    "Collection": {
+      "name": "Algae Collection",
+      "description": "We collect your harvested algae at competitive rates",
+      "icon": "fas fa-hand-holding"
+    },
+    "Testing": {
+      "name": "Quality Testing",
+      "description": "Professional quality analysis and certification",
+      "icon": "fas fa-flask"
+    },
+    "Payment": {
+      "name": "Instant Payment",
+      "description": "Quick and secure payment processing",
+      "icon": "fas fa-credit-card"
+    },
+    "Storage": {
+      "name": "Cold Storage",
+      "description": "Temperature-controlled storage facilities",
+      "icon": "fas fa-snowflake"
+    },
+    "Processing": {
+      "name": "Processing",
+      "description": "Value-added processing services",
+      "icon": "fas fa-cogs"
+    },
+    "Export": {
+      "name": "Export Services",
+      "description": "International shipping and documentation",
+      "icon": "fas fa-shipping-fast"
+    }
+  }
+}
+
+
